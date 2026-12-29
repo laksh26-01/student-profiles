@@ -16,6 +16,18 @@ python student_profiles.py
 - Shows everyone sorted by roll number, name or marks (highest marks first)
 - Finds one student by roll number
 
+## Example
+
+Showing two students sorted by marks:
+
+```
+Choose 1-4: 2
+Sort by (roll/name/marks): marks
+Roll | Name | Branch | Marks
+1 | Asha | AIML | 88.0
+2 | Ravi | CSE | 75.0
+```
+
 ## How it works
 
 Each roll number is a key in a dictionary. Its value is another dictionary with that student's details:
@@ -27,7 +39,7 @@ students = {
 }
 ```
 
-Finding a student is a direct lookup by key. Sorting uses Python's `sorted()` with a small function that tells it which detail to compare.
+Finding a student is a direct lookup by key. Sorting uses Python's `sorted()`. For name and marks, a small function tells it which detail to compare. Roll numbers need no function, because they are the keys.
 
 ## Limits
 
